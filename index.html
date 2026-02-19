@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Demonstration</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+        }
+
+        .box {
+            background-color: #7983ff;
+            color: white;
+            width: 300px; 
+            padding: 50px; 
+            border: 15px solid green; 
+            margin: 40px; 
+            text-align: center;
+        }
+            box-sizing: border-box; 
+
+        .explanation {
+            background-color: lightyellow;
+            border: 2px solid orange;
+            padding: 10px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Box Model Demonstration</h1>
+
+    <div class="box">
+        This element has 50px of **padding** (light blue area inside the border), a 15px solid **border** (green line), and 40px of **margin** (transparent space outside the border separating it from the page edge and other elements).
+    </div>
+
+    <div class="explanation">
+        <p>
+            The CSS **box model** consists of the content, padding, border, and margin.
+        </p>
+        <ul>
+            <li>**Content**: The actual text, images, or other media (blue area).</li>
+            <li>**Padding**: Transparent space *inside* the border, around the content (acquires the background color of the content area).</li>
+            <li>**Border**: A line that goes around the padding and content.</li>
+            <li>**Margin**: Transparent space *outside* the border, used to create distance between elements.</li>
+        </ul>
+        <p>You can use your browser's developer tools to inspect the box model visually.</p>
+    </div>
+
+</body>
+</html>

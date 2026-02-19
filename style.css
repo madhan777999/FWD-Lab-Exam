@@ -1,0 +1,49 @@
+body {
+   
+    background-color: #f0f8ff; 
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6; 
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto; 
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+   
+    color: #005f73; 
+    text-align: center; 
+    margin-bottom: 25px; 
+    padding-bottom: 10px; 
+    border-bottom: 2px solid #005f73;
+}
+
+.intro-paragraph {
+    
+    margin-bottom: 15px; 
+    padding: 10px; 
+    line-height: 1.8; 
+}
+
+.college-link {
+   
+    display: inline-block; 
+    margin-top: 20px; 
+    padding: 10px 15px; 
+    background-color: #007bff; 
+    color: white; 
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.college-link:hover {
+    background-color: #0056b3; 
+}
